@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#C8008F</color>
+    <color name="colorPrimaryDark">#0B1018</color>
+    <color name="colorAccent">#FFE100</color>
+    <color name="ic_launcher_background">#C8008F</color>
+    <color name="splash_background">#0B1018</color>
+</resources>

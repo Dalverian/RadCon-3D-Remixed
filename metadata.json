@@ -1,0 +1,8 @@
+{
+  "name": "Remix Rad-Con Scroller",
+  "description": "A third person game where a radiological control technician collects bags of RAM before dying of radiation poisoning. featuring retro graphics and a Geiger counter audio cue that gets faster over time",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

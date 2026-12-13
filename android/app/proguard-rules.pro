@@ -1,0 +1,3 @@
+-keep class com.getcapacitor.** { *; }
+-keep class com.radcon.scroller3d.** { *; }
+-dontwarn com.getcapacitor.**
